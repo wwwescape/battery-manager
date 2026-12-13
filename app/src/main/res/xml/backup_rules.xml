@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Auto Backup on Android 11 and lower (see data_extraction_rules.xml for 12+). Settings are
+     backed up; the battery history never leaves the device, and would be wrong on another one. -->
+<full-backup-content>
+    <include domain="file" path="datastore/settings.preferences_pb" />
+    <include domain="sharedpref" path="theme_prefs_sync.xml" />
+</full-backup-content>

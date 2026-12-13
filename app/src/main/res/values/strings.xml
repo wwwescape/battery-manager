@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Battery Manager</string>
+    <string name="title_overview">Overview</string>
+    <string name="title_apps">Apps</string>
+    <string name="title_fixes">Fixes</string>
+    <string name="title_health">Health</string>
+    <string name="title_detailed">Detailed mode</string>
+    <string name="detailed_off_title">Detailed mode is off</string>
+    <string name="detailed_off_body">Follow the steps below to turn it on. Every command but the last is needed, even if Usage access is already on.</string>
+    <string name="title_settings">Settings</string>
+
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_see_all">See all</string>
+
+    <!-- Durations -->
+    <string name="duration_under_minute">under a minute</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours">%1$d h</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+    <string name="duration_days">%1$d days</string>
+
+    <!-- Fast-drain notification -->
+    <string name="channel_drain">Fast drain</string>
+    <string name="channel_drain_description">When the battery falls fast while you aren\'t using the phone</string>
+    <string name="alert_title">Battery falling fast</string>
+    <string name="alert_body">%1$s lost in %2$s with the screen off. Tap to see which apps were busy.</string>
+
+    <!-- Access -->
+    <string name="access_card_title">Let Battery Manager see app use</string>
+    <string name="access_card_body">To show which apps use your battery, Android needs you to turn on Usage access for Battery Manager. It\'s read on this phone only. If the switch is greyed out, open App info, tap ⋮ and choose \"Allow restricted settings\" first.</string>
+    <string name="access_card_action">Open settings</string>
+
+    <!-- Ranges -->
+    <string name="range_since_charge">Since last charge</string>
+    <string name="range_day">24 hours</string>
+    <string name="range_three_days">3 days</string>
+    <string name="range_week">7 days</string>
+
+    <!-- Overview -->
+    <string name="hero_left">%1$s left</string>
+    <string name="hero_until_full">Full in %1$s</string>
+    <string name="hero_full">Fully charged</string>
+    <string name="hero_charging">Plugged in</string>
+    <string name="hero_learning">Learning how your battery is used</string>
+    <string name="hero_drawing">using %1$d mA</string>
+    <string name="hero_charging_at">%1$d mA</string>
+    <string name="hero_on_rate">Screen on %1$s per hour</string>
+    <string name="hero_off_rate">Screen off %1$s per hour</string>
+
+    <string name="savings_title">You could save about %1$s a day</string>
+    <plurals name="savings_title_small">
+        <item quantity="one">%1$d small thing to improve</item>
+        <item quantity="other">%1$d small things to improve</item>
+    </plurals>
+    <string name="savings_extra">About %1$s more from each full charge</string>
+
+    <string name="history_title">Battery level</string>
+    <string name="history_empty_title">Building your history</string>
+    <string name="history_empty_body">A reading is taken about every 15 minutes. Come back in an hour or so for the first chart; a full day gives a much better picture.</string>
+    <string name="chart_hint">Touch the chart to see any moment</string>
+    <string name="chart_now">Now</string>
+    <string name="chart_level">Level</string>
+    <string name="chart_screen_on">Screen on</string>
+    <string name="chart_screen_off">Screen off</string>
+    <string name="chart_charging">Plugged in</string>
+    <string name="chart_description">Battery level chart: from %1$d to %2$d percent, lowest %3$d percent</string>
+
+    <string name="where_title">Where it went</string>
+    <string name="where_subtitle_parts">By part of the phone, in percent of a full battery</string>
+    <string name="where_subtitle_screen">In percent of a full battery</string>
+    <string name="where_more">More detail</string>
+    <string name="where_empty">Not enough time on battery measured yet.</string>
+    <string name="where_for">over %1$s</string>
+    <string name="where_screen_on">Screen on</string>
+    <string name="where_screen_off">Screen off</string>
+    <string name="part_screen">Screen</string>
+    <string name="part_mobile">Mobile network</string>
+    <string name="part_wifi">Wi-Fi</string>
+    <string name="part_location">Location and sensors</string>
+    <string name="part_bluetooth">Bluetooth</string>
+    <string name="part_processor">Processor</string>
+    <string name="part_other">Everything else</string>
+
+    <string name="top_apps_title">Top apps</string>
+    <string name="top_apps_measured">Android\'s own figures since the last charge</string>
+    <string name="top_apps_estimated">Estimated from the time each app was open</string>
+
+    <string name="always_title">Always on</string>
+    <string name="always_subtitle">These cost little by themselves. What counts is which apps use them.</string>
+    <string name="always_location">Location: %1$s</string>
+    <string name="always_location_none">No app may use it while closed</string>
+    <plurals name="always_location_apps">
+        <item quantity="one">%1$d app may use it while closed</item>
+        <item quantity="other">%1$d apps may use it while closed</item>
+    </plurals>
+    <string name="always_bluetooth">Bluetooth: %1$s</string>
+    <string name="always_bluetooth_unknown">Which apps scan with it shows in Detailed mode</string>
+    <string name="always_bluetooth_early">Which apps scan with it shows after an hour on battery</string>
+    <string name="always_bluetooth_none">No app scans much in the background</string>
+    <plurals name="always_bluetooth_apps">
+        <item quantity="one">%1$d app scans a lot in the background</item>
+        <item quantity="other">%1$d apps scan a lot in the background</item>
+    </plurals>
+    <string name="always_mobile">Mobile data: %1$s</string>
+    <plurals name="always_mobile_apps">
+        <item quantity="one">%1$s a day in the background, by %2$d app</item>
+        <item quantity="other">%1$s a day in the background, by %2$d apps</item>
+    </plurals>
+    <string name="always_mobile_unknown">Turn on Usage access to see which apps use it</string>
+    <string name="state_on">on</string>
+    <string name="state_off">off</string>
+    <string name="state_unknown">not known</string>
+
+    <!-- Apps -->
+    <string name="sort_battery">Battery</string>
+    <string name="sort_background">Background</string>
+    <string name="sort_data">Data</string>
+    <string name="sort_location">Location</string>
+    <string name="sort_note_measured">Android\'s own figures since the last charge, in percent of a full battery.</string>
+    <string name="sort_note_estimated">Estimated battery used while each app was open. Work done while an app is closed shows under Background.</string>
+    <string name="sort_note_background">How busy each app was while you weren\'t using it: data, running services, location and keeping the phone awake.</string>
+    <string name="sort_note_data">Mobile data and Wi-Fi together.</string>
+    <string name="sort_note_location">Apps allowed to use your location even while closed.</string>
+    <string name="apps_empty_title">Nothing to show</string>
+    <string name="apps_empty_body">No app matches this view in the chosen time.</string>
+    <string name="level_high">High</string>
+    <string name="level_medium">Medium</string>
+    <string name="level_low">Low</string>
+    <string name="location_always_short">Always</string>
+    <string name="reason_needed">You need this one</string>
+    <string name="reason_front">%1$s open</string>
+    <string name="reason_service">Ran %1$s in the background</string>
+    <string name="reason_data">%1$s background data</string>
+    <string name="reason_location">Location always</string>
+    <string name="reason_unrestricted">Unrestricted</string>
+
+    <!-- One app -->
+    <string name="app_gone_title">No details</string>
+    <string name="app_gone_body">This app was removed, or did nothing in the chosen time.</string>
+    <string name="verdict_hidden">Busy in the background although you barely open it</string>
+    <string name="verdict_background">Uses battery while you aren\'t using it</string>
+    <string name="verdict_use">Uses a lot because you use it a lot</string>
+    <string name="verdict_some">Some background activity</string>
+    <string name="verdict_light">Light on battery</string>
+    <string name="app_section_fixes">What you can do</string>
+    <string name="app_fine_title">Nothing to fix</string>
+    <string name="app_fine_body">This app isn\'t doing anything worth changing.</string>
+    <string name="app_needed_title">Left alone</string>
+    <string name="app_needed_body">You said this app must keep working in the background, so nothing is suggested.</string>
+    <string name="app_needed">I need this in the background</string>
+    <string name="app_needed_subtitle">Stops advice that could delay its notifications or tracking</string>
+    <string name="app_open_battery">Battery settings</string>
+    <string name="app_open_data">Data settings</string>
+    <string name="app_open_info">App info and permissions</string>
+    <string name="facts_title">What it did</string>
+    <string name="fact_battery">Battery used</string>
+    <string name="fact_battery_measured">Android\'s own figure</string>
+    <string name="fact_battery_estimated">Estimated, while it was open</string>
+    <string name="fact_front">Open on screen</string>
+    <string name="fact_service">Running service</string>
+    <string name="fact_service_note">Music, navigation, tracking or a permanent notification</string>
+    <string name="fact_data_background">Background data</string>
+    <string name="fact_data_note">%1$s mobile, %2$s Wi-Fi. %3$s in all.</string>
+    <string name="fact_location">Location while closed</string>
+    <string name="fact_location_always">Allowed</string>
+    <string name="fact_location_not">Not allowed</string>
+    <string name="fact_restriction">Background battery use</string>
+    <string name="fact_unrestricted">Unrestricted</string>
+    <string name="fact_managed">Managed by Android</string>
+    <string name="fact_last_used">Last opened</string>
+    <string name="ago">%1$s ago</string>
+    <string name="ago_now">Within the last hour</string>
+    <string name="detail_title">Behind the scenes</string>
+    <string name="detail_subtitle">From Android, since the last charge</string>
+    <string name="detail_awake">Kept the phone awake</string>
+    <string name="detail_awake_note">Mostly: %1$s</string>
+    <string name="detail_wakeups">Times it woke the phone</string>
+    <string name="detail_gps">GPS</string>
+    <string name="detail_ble">Bluetooth scanning</string>
+    <string name="detail_of_background">%1$s of it in the background</string>
+    <string name="detail_radio">Mobile radio active</string>
+    <string name="detail_cpu">Processor time</string>
+
+    <!-- Fixes -->
+    <string name="total_label">If you did all of these</string>
+    <string name="total_value">%1$s a day</string>
+    <string name="total_extra">About %1$s more from each full charge. This is an estimate from your own use.</string>
+    <string name="total_note">How much longer a charge would last shows once a day or so has been measured.</string>
+    <string name="fixes_empty_title">Nothing worth changing</string>
+    <string name="fixes_empty_body">Your phone and apps look fine over the last three days. New advice appears here when something changes.</string>
+    <string name="fixes_empty_no_access">Turn on Usage access to get advice about your apps.</string>
+    <plurals name="fixes_restore">
+        <item quantity="one">Show %1$d hidden suggestion again</item>
+        <item quantity="other">Show %1$d hidden suggestions again</item>
+    </plurals>
+    <string name="impact_high">High impact</string>
+    <string name="impact_medium">Medium impact</string>
+    <string name="impact_low">Low impact</string>
+    <string name="saving_small">A small saving</string>
+    <string name="saving_measured">Saves about %1$s a day</string>
+    <string name="saving_typical">Typically saves about %1$s a day</string>
+    <string name="saving_with_time">%1$s, or %2$s more per charge</string>
+    <string name="fix_now">Fix now</string>
+    <string name="fix_done">I did this</string>
+    <string name="fix_more">More</string>
+    <string name="fix_less">Less</string>
+    <string name="fix_dismiss">Not for me</string>
+    <string name="fix_how_label">How</string>
+    <string name="fix_cost_label">What you give up</string>
+    <plurals name="fix_more_for_app">
+        <item quantity="one">%1$d more suggestion for %2$s</item>
+        <item quantity="other">%1$d more suggestions for %2$s</item>
+    </plurals>
+    <string name="open_uninstall">Uninstall</string>
+    <string name="open_apps">Show apps</string>
+    <string name="open_setting">Open setting</string>
+    <string name="applied">Done: %1$s</string>
+    <string name="applied_failed">Your phone didn\'t accept the change. Open the setting and change it there.</string>
+
+    <string name="section_done">Did it help?</string>
+    <string name="done_measuring">Done %1$s. Measuring the difference; this takes a day or two.</string>
+    <string name="done_screen_off">Screen off: %1$s per hour before, %2$s now</string>
+    <string name="done_screen_on">Screen on: %1$s per hour before, %2$s now</string>
+    <string name="done_better">%1$d%% less drain</string>
+    <string name="done_worse">%1$d%% more drain</string>
+    <string name="done_same">No clear difference</string>
+    <string name="done_remove">Remove from list</string>
+    <string name="done_note">Compares up to a week before and after each change. Other things you did differently count too.</string>
+
+    <string name="fix_unused">Remove %1$s</string>
+    <string name="fix_data">Stop background data for %1$s</string>
+    <string name="fix_location">Limit location for %1$s</string>
+    <string name="fix_service">Stop %1$s running all day</string>
+    <string name="fix_unrestricted">Let Android manage %1$s</string>
+    <string name="fix_awake">Stop %1$s keeping the phone awake</string>
+    <string name="fix_wakes">Stop %1$s waking the phone</string>
+    <string name="fix_ble">Stop %1$s scanning Bluetooth</string>
+    <string name="fix_heavy">Use %1$s a bit less</string>
+    <string name="fix_idle">Find out what drains it while idle</string>
+    <string name="fix_signal">Help the phone in weak signal</string>
+    <string name="fix_adaptive">Turn on Adaptive battery</string>
+    <string name="fix_aod">Turn off the always-on display</string>
+    <string name="fix_brightness">Let the phone set the brightness</string>
+    <string name="fix_timeout">Turn the screen off sooner</string>
+    <string name="fix_ble_scanning">Turn off Bluetooth scanning</string>
+    <string name="fix_wifi_scanning">Turn off Wi-Fi scanning</string>
+
+    <string name="why_unused">You haven\'t opened it for %1$d days, yet it still works in the background.</string>
+    <string name="why_unused_never">You haven\'t opened it in the last 60 days, yet it still works in the background.</string>
+    <string name="why_data">It moves about %1$s a day while you aren\'t using it.</string>
+    <string name="why_location">It may read your location even while it\'s closed.</string>
+    <string name="why_location_used">It used GPS for %1$s a day while it was closed.</string>
+    <string name="why_service">It runs for %1$s a day, mostly while you aren\'t using it.</string>
+    <string name="why_unrestricted">It\'s set to Unrestricted, so Android can\'t hold it back when the phone rests.</string>
+    <string name="why_awake">It kept the phone awake for %1$s a day with nothing on screen.</string>
+    <string name="why_wakes">It woke the phone about %1$d times a day.</string>
+    <string name="why_ble">It scans for Bluetooth devices for %1$s a day in the background.</string>
+    <string name="why_heavy">It uses about %1$s of your battery a day, because it\'s open a lot.</string>
+    <string name="why_idle">The battery loses %1$s per hour with the screen off. A phone at rest loses under 1%%.</string>
+    <string name="why_signal">The phone had little or no signal %1$d%% of the time, and searching for it uses a lot of power.</string>
+    <string name="why_adaptive">It\'s off. With it on, Android holds back apps you rarely use.</string>
+    <string name="why_aod">Part of the screen stays lit all day, even while the phone lies on a table.</string>
+    <string name="why_brightness">The brightness is fixed at %1$d%%. Automatic brightness is usually lower, especially indoors.</string>
+    <string name="why_timeout">The screen stays on for %1$s after you stop touching it.</string>
+    <string name="why_ble_scanning">Apps can look for Bluetooth devices at any time, even when Bluetooth is off.</string>
+    <string name="why_wifi_scanning">Apps can look for Wi-Fi networks at any time, even when Wi-Fi is off.</string>
+
+    <string name="how_unused">Android asks you to confirm before removing it.</string>
+    <string name="how_data">Turn off \"Background data\" on the page that opens.</string>
+    <string name="how_location">Tap Permissions, then Location, and choose \"Allow only while using the app\".</string>
+    <string name="how_service">First look inside the app for a tracking, sync or permanent-notification option. If there isn\'t one, choose Restricted on the page that opens.</string>
+    <string name="how_unrestricted">Choose Optimized on the page that opens.</string>
+    <string name="how_restrict">Choose Restricted on the page that opens. On some phones you first tap \"Allow background usage\".</string>
+    <string name="how_ble">Tap Permissions, then Nearby devices, and choose \"Don\'t allow\".</string>
+    <string name="how_heavy">Lower brightness, dark theme and Wi-Fi instead of mobile data make the same time cost less. The saving shown is for using it a third less.</string>
+    <string name="how_idle">Open the Apps tab and sort by Background. The apps at the top are the likely cause.</string>
+    <string name="how_signal">Use Wi-Fi calling where your operator has it, or airplane mode with Wi-Fi on in places without signal.</string>
+    <string name="how_adaptive">In the battery settings, look for \"Adaptive battery\" or \"Adaptive preferences\".</string>
+    <string name="how_aod">In the display settings, look under \"Lock screen\" or \"Always-on display\".</string>
+    <string name="how_brightness">In the display settings, turn on \"Adaptive brightness\".</string>
+    <string name="how_timeout">In the display settings, set \"Screen timeout\" to 30 seconds.</string>
+    <string name="how_scanning">In the location settings, open \"Location services\" and turn the scanning off.</string>
+
+    <string name="cost_unused">You lose the app and what it stores on this phone. You can install it again at any time.</string>
+    <string name="cost_data">It updates when you open it. Messages and notifications from it may come late or not at all.</string>
+    <string name="cost_location">Background features such as location sharing, trip tracking or arrival alerts stop.</string>
+    <string name="cost_service">Whatever it was doing all day stops. Don\'t do this for a fitness band, a medical app or an alarm.</string>
+    <string name="cost_restrict">Its notifications may arrive late. Keep it as it is for chat, alarms, or anything urgent.</string>
+    <string name="cost_ble">It can\'t find or connect to nearby devices. Don\'t do this for your watch, earbuds or car.</string>
+    <string name="cost_heavy">Only the time you\'d have spent in it.</string>
+    <string name="cost_idle">Nothing; this only looks.</string>
+    <string name="cost_signal">In airplane mode you can\'t be reached by ordinary calls or texts.</string>
+    <string name="cost_adaptive">Notifications from apps you rarely open can arrive later.</string>
+    <string name="cost_aod">You tap or lift the phone to see the time.</string>
+    <string name="cost_brightness">The brightness changes by itself. You can still adjust it.</string>
+    <string name="cost_timeout">The screen goes dark sooner while you read without touching it.</string>
+    <string name="cost_scanning">Location can be a little slower or less exact indoors.</string>
+
+    <!-- Tips: saving battery -->
+    <string name="section_tips">Good to know</string>
+    <string name="tip_switches_title">You can leave location, Bluetooth and data on</string>
+    <string name="tip_switches_body">With no app using them, each costs very little. Turning them off all day is a nuisance for a small gain. Limiting the few apps that use them in the background saves more, and you lose nothing.</string>
+    <string name="tip_recents_title">Don\'t swipe apps away</string>
+    <string name="tip_recents_body">Closing apps from the recent apps list rarely saves battery. Opening them again from scratch takes more power than leaving them paused.</string>
+    <string name="tip_saver_title">Use Battery Saver before it\'s low</string>
+    <string name="tip_saver_body">On a long day, turn it on in the morning. It limits background work for every app at once. You can also have it switch on by itself at a level you choose.</string>
+    <string name="tip_saver_action">Battery Saver</string>
+    <string name="tip_dark_title">Dark theme helps on OLED screens</string>
+    <string name="tip_dark_body">Black pixels use almost no power on an OLED screen. The gain is largest at high brightness; on an LCD screen there is none.</string>
+    <string name="tip_display_action">Display settings</string>
+    <string name="tip_wifi_title">Prefer Wi-Fi over mobile data</string>
+    <string name="tip_wifi_body">Sending the same amount over Wi-Fi takes less power, and weak mobile signal makes the difference bigger.</string>
+    <string name="tip_signal_title">Poor signal drains quietly</string>
+    <string name="tip_signal_body">In a basement, lift or rural area the phone sends at full power and keeps searching. Wi-Fi calling, or airplane mode with Wi-Fi on, stops that.</string>
+    <string name="tip_signal_action">Network settings</string>
+    <string name="tip_boosters_title">Skip battery booster apps</string>
+    <string name="tip_boosters_body">Apps that kill other apps or \"cool\" the phone make Android restart everything again and again, which uses more battery.</string>
+
+    <!-- Health -->
+    <string name="health_of_new">of its capacity when new</string>
+    <string name="grade_good">Your battery is healthy</string>
+    <string name="grade_good_body">If a charge doesn\'t last, look at the Fixes tab: the battery itself isn\'t the cause.</string>
+    <string name="grade_worn">Your battery is wearing out</string>
+    <string name="grade_worn_body">It holds noticeably less than when new, so each charge is shorter whatever you change. Good habits slow this down.</string>
+    <string name="grade_replace">Consider a new battery</string>
+    <string name="grade_replace_body">So much capacity is gone that a replacement would do more than any setting.</string>
+    <string name="grade_fault_body">Android reports a problem with the battery. Have it checked, and stop using the phone if the back bulges or it gets very hot.</string>
+    <string name="grade_unknown">Still measuring</string>
+    <string name="grade_unknown_body">Your phone doesn\'t report this directly. After a day or so of readings, an estimate appears here.</string>
+    <string name="grade_unknown_design">Your phone doesn\'t say how much the battery held when new, so wear can\'t be worked out.</string>
+    <string name="source_android">Reported by Android</string>
+    <string name="source_learned">Learned by Android from your full charges</string>
+    <string name="source_measured">Estimated from the fuel gauge, give or take a few percent</string>
+    <string name="health_facts_title">Battery facts</string>
+    <string name="health_full">A full charge holds</string>
+    <string name="health_design">When new</string>
+    <string name="mah">%1$d mAh</string>
+    <string name="health_cycles">Charge cycles</string>
+    <string name="health_cycles_note" formatted="false">One cycle is 100% of charge used, in one go or in parts. Most phone batteries keep about 80% after 500 to 1,000 cycles.</string>
+    <string name="health_cycles_missing">Needs Android 14 or newer, and a phone that counts them</string>
+    <string name="not_reported">Not reported</string>
+    <string name="health_temperature">Temperature now</string>
+    <string name="health_voltage">Voltage now</string>
+    <string name="health_status">Android\'s check</string>
+    <string name="health_status_good">No problem found</string>
+    <string name="health_status_bad">Problem found</string>
+    <string name="section_habits">How you treat it</string>
+    <string name="habits_empty">Your charging habits show here after two days of readings.</string>
+    <string name="habit_heat_good">Stays cool enough</string>
+    <string name="habit_heat_bad">Gets too hot too often</string>
+    <string name="habit_heat_body">%1$s on average, %2$s at most. Above 40 °C it ages faster.</string>
+    <string name="habit_full_good">Not kept full for long</string>
+    <string name="habit_full_bad" formatted="false">Spends hours at 100% on the charger</string>
+    <string name="habit_full_body">%1$s h a day full and plugged in, above 80%% for %2$d%% of the time.</string>
+    <string name="habit_empty_good">Rarely runs empty</string>
+    <string name="habit_empty_bad">Runs almost empty too often</string>
+    <string name="habit_empty_body">Down to 10%% or less about %1$s times a week.</string>
+    <string name="section_longevity">Make it last for years</string>
+    <string name="tip_battery_action">Battery settings</string>
+    <string name="tip_limit_title" formatted="false">Stop charging at 80% when you can</string>
+    <string name="tip_limit_body" formatted="false">A battery ages fastest when it sits full. Many phones have a charging limit in the battery settings. Use it on ordinary days, and charge to 100% when you need the whole day.</string>
+    <string name="tip_heat_title">Keep it cool</string>
+    <string name="tip_heat_body">Heat does the most lasting harm. Don\'t charge under a pillow or in the sun, take off a thick case if the phone gets hot, and don\'t play games while fast charging.</string>
+    <string name="tip_top_up_title">Short top-ups are fine</string>
+    <string name="tip_top_up_body" formatted="false">There\'s no need to empty it first. Staying between about 20% and 80% is easier on the battery than going from 0 to 100.</string>
+    <string name="tip_overnight_title">Charging overnight</string>
+    <string name="tip_overnight_body">It\'s safe. Turn on Adaptive charging if your phone has it: it waits and finishes just before your alarm, so the battery doesn\'t sit full all night.</string>
+    <string name="tip_replace_title">When to replace it</string>
+    <string name="tip_replace_body" formatted="false">Below about 80% of its original capacity, or when the phone switches off with charge left. A new battery costs far less than a new phone.</string>
+
+    <!-- Detailed mode -->
+    <string name="detailed_on_title">Detailed mode is on</string>
+    <string name="detailed_on_body">Battery Manager reads Android\'s own battery figures. Run the last command too if you want to fix phone-wide settings with one tap.</string>
+    <string name="detailed_on_body_fixes">Battery Manager reads Android\'s own battery figures, and can fix phone-wide settings with one tap.</string>
+    <string name="detailed_early_body">Android starts these figures again when you charge, and so far they cover only %1$s on battery. Unplug the phone and use it as usual: they\'re used after an hour. Until then you see the app\'s own measurements.</string>
+    <string name="detailed_unreadable_title">Allowed, but not readable</string>
+    <string name="detailed_unreadable_body">This phone gave no battery figures the app understands. It keeps working with its own measurements.</string>
+    <string name="detailed_needs_usage">Usage access is off. Android asks for both: turn it on in Settings, under Access.</string>
+    <string name="detailed_unreadable_message">Android answered: %1$s</string>
+    <string name="detailed_what_title">What it adds</string>
+    <string name="detailed_what_body">Android keeps exact battery accounts but hides them from ordinary apps. With this one-time permission you see what every app really used, also in the background: keeping the phone awake, GPS, Bluetooth scans and mobile radio, and how much went to the screen, network and processor.</string>
+    <string name="detailed_steps_title">Turn it on once</string>
+    <string name="detailed_step_1">On the phone, open Settings, About phone, and tap \"Build number\" seven times. Then turn on \"USB debugging\" in Developer options.</string>
+    <string name="detailed_step_2">Install Google\'s free \"SDK Platform-Tools\" on a computer and connect the phone with a USB cable. Accept the question on the phone.</string>
+    <string name="detailed_step_3">Run these commands on the computer, one at a time. Only the last is optional: it lets \"Fix now\" change phone-wide settings.</string>
+    <string name="detailed_step_4">Tap \"Check again\" below. You can then turn USB debugging off; the permission stays until you uninstall the app.</string>
+    <string name="detailed_check">Check again</string>
+    <string name="detailed_checking">Checking…</string>
+    <string name="detailed_safe_title">Is this safe?</string>
+    <string name="detailed_safe_body">It needs no root and changes nothing on your phone by itself. All but the last command let the app read system reports, and it only reads the battery one. One of them also gives access to other users and work profiles, because Android\'s report covers them; the app uses it for nothing else. The last command lets it change system settings, which happens only when you tap \"Fix now\". The app has no internet access, so nothing can leave the phone.</string>
+
+    <!-- Settings: tracking -->
+    <string name="section_tracking">Tracking</string>
+    <string name="setting_tracking">Keep a battery history</string>
+    <string name="setting_tracking_subtitle">One short reading about every 15 minutes</string>
+    <string name="setting_alert">Warn about fast drain</string>
+    <string name="setting_alert_subtitle">When it falls fast with the screen off, at most once in 8 hours</string>
+    <string name="setting_clear">Clear history</string>
+    <string name="setting_clear_subtitle">Readings are kept for 60 days</string>
+    <string name="clear_title">Clear battery history?</string>
+    <string name="clear_body">All readings are deleted from this phone and can\'t be recovered. Charts, savings and health estimates start again from nothing.</string>
+
+    <!-- Settings: access -->
+    <string name="section_access">Access</string>
+    <string name="access_granted">Allowed</string>
+    <string name="setting_access_usage">Usage access</string>
+    <string name="access_usage_needed">Needed to see which apps use battery</string>
+    <string name="access_optional_detailed">Optional: Android\'s exact figures for every app</string>
+    <string name="setting_access_write">Modify system settings</string>
+    <string name="access_optional_write">Optional: fix brightness and timeout in one tap</string>
+    <string name="setting_access_notify">Notifications</string>
+    <string name="access_optional_notify">Optional: only for the fast-drain warning</string>
+
+    <!-- Settings: about -->
+    <string name="section_about">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="privacy_statement_body">Battery Manager works entirely on your device. What it reads about your apps and battery is used only to show it to you; the battery history stays on this device and is never backed up. There\'s no account, no analytics and no internet access.</string>
+    <string name="setting_faq">Questions &amp; answers</string>
+    <string name="setting_faq_subtitle">Where the numbers come from</string>
+    <string name="section_privacy_policy">Privacy Policy</string>
+    <string name="section_open_source_licenses">Open-source licenses</string>
+    <string name="settings_row_licenses_subtitle">Third-party software notices</string>
+
+    <string name="faq_q_accuracy">How exact are the app figures?</string>
+    <string name="faq_a_accuracy">Without Detailed mode they\'re estimates: the battery\'s fall is split over the apps that were on screen at the time. What an app does while closed is shown as facts (data, running time, permissions) instead of a made-up percentage. In Detailed mode the figures are Android\'s own.</string>
+    <string name="faq_q_switches">Should I turn off location, Bluetooth or data?</string>
+    <string name="faq_a_switches">Usually not. Being switched on costs little; apps using them in the background is what costs. Limit those apps and leave the switches on.</string>
+    <string name="faq_q_measure">How are savings worked out?</string>
+    <string name="faq_a_measure">From what each app did on your phone over the last three days, multiplied by what that typically costs on a current phone, such as a minute of GPS or a megabyte of background data. \"Typically\" marks a general figure, where your phone doesn\'t tell. After you make a change, the Fixes tab compares the real drain before and after.</string>
+    <string name="faq_q_limits">Why can\'t the app fix everything itself?</string>
+    <string name="faq_a_limits">Android doesn\'t let one app restrict another. For your apps, Battery Manager opens the right page and tells you what to choose. Some phone-wide settings it can change for you, once you allow that.</string>
+    <string name="faq_q_detailed">Do I need Detailed mode?</string>
+    <string name="faq_a_detailed">No. It needs a computer once, and it\'s worth it if the battery drains while the phone lies idle: only Android\'s own figures show what each app does then.</string>
+    <string name="faq_q_cost">Does this app use battery itself?</string>
+    <string name="faq_a_cost">Very little. It takes one short reading about every 15 minutes, when Android is doing other work anyway, and none while the phone sleeps deeply. Nothing else runs when the app is closed.</string>
+    <string name="faq_q_health">Why does the health figure differ from another app?</string>
+    <string name="faq_a_health">Some phones report it, others don\'t. Where it\'s missing, it\'s estimated from the fuel gauge, which is a few percent off and changes with temperature. Look at the trend over months rather than one reading.</string>
+    <string name="faq_q_boosters">Why is there no \"Boost\" button?</string>
+    <string name="faq_a_boosters">Because it doesn\'t work. Android restarts most closed apps by itself, and starting them again uses more power than leaving them paused.</string>
+
+    <!-- Settings: appearance -->
+    <string name="section_appearance">Appearance</string>
+    <string name="setting_dynamic_color">Dynamic Color (Material You)</string>
+    <string name="setting_dynamic_color_subtitle">Sync with wallpaper colors</string>
+    <string name="setting_color_theme">Color Theme</string>
+    <string name="setting_theme">Theme</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_mode_system">System Default</string>
+    <string name="color_theme_default">App Default</string>
+    <string name="color_theme_ocean">Ocean</string>
+    <string name="color_theme_forest">Forest</string>
+    <string name="color_theme_sunset">Sunset</string>
+    <string name="color_theme_grape">Grape</string>
+    <string name="color_theme_rose">Rose</string>
+    <string name="color_theme_slate">Slate</string>
+    <string name="color_theme_gold">Gold</string>
+    <string name="color_theme_teal">Teal</string>
+    <string name="color_theme_plum">Plum</string>
+    <string name="color_theme_moss">Moss</string>
+    <string name="color_theme_coral">Coral</string>
+    <string name="color_theme_indigo">Indigo</string>
+    <string name="color_theme_mustard">Mustard</string>
+    <string name="color_theme_crimson">Crimson</string>
+    <string name="color_theme_mint">Mint</string>
+    <string name="color_theme_periwinkle">Periwinkle</string>
+    <string name="setting_theme_contrast">Contrast</string>
+    <string name="contrast_standard">Standard</string>
+    <string name="contrast_medium">Medium</string>
+    <string name="contrast_high">High</string>
+    <string name="setting_pure_dark">Pure Black</string>
+    <string name="setting_pure_dark_subtitle">True black background in dark theme</string>
+    <string name="setting_absolute_dark">Absolute Black</string>
+    <string name="setting_absolute_dark_subtitle">Flatten every surface to black in dark theme</string>
+
+    <!-- Licenses -->
+    <string name="section_licenses_intro_title">Compliance &amp; Credits</string>
+    <string name="section_licenses_intro_body">Battery Manager is built using world-class open-source software. Below is a list of the libraries that make this app possible.</string>
+    <string name="license_badge_apache">Apache 2.0</string>
+    <string name="license_badge_android_sdk">Android SDK License</string>
+    <string name="library_version_license_format">%1$s • %2$s</string>
+    <string name="licenses_footer_format">%1$s © %2$d. All trademarks are the property of their respective owners.</string>
+    <string name="lib_desc_compose">UI toolkit for native Android</string>
+    <string name="lib_desc_core_ktx">Kotlin extensions for Android core APIs</string>
+</resources>
